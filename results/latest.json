@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-28T16:16:41Z",
+  "checked_at": "2026-11-29T16:24:00Z",
   "passed": true,
   "failed_step": "",
   "error_lines": [],
   "needpedia_commit": "c41c8b1a3e70e272397ee233314985106cddd47d",
-  "run_url": "https://github.com/Queuevius/needpedia-build-check/actions/runs/46163965256",
-  "last_passed_at": "2026-11-28T16:16:41Z"
+  "run_url": "https://github.com/Queuevius/needpedia-build-check/actions/runs/46283300080",
+  "last_passed_at": "2026-11-29T16:24:00Z"
 }
